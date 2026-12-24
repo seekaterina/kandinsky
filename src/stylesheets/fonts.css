@@ -1,23 +1,11 @@
 @font-face {
     font-family: 'TikTok Sans';
-    src: url('../fonts/TikTokSans-Regular.eot');
-    src: url('../fonts/TikTokSans-Regular.eot?#iefix') format('embedded-opentype'),
-        url('../fonts/TikTokSans-Regular.woff2') format('woff2'),
-        url('../fonts/TikTokSans-Regular.woff') format('woff'),
-        url('../fonts/TikTokSans-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Climate Crisis';
-    src: url('../fonts/ClimateCrisis-Regular.eot');
-    src: url('../fonts/ClimateCrisis-Regular.eot?#iefix') format('embedded-opentype'),
-        url('../fonts/ClimateCrisis-Regular.woff2') format('woff2'),
-        url('../fonts/ClimateCrisis-Regular.woff') format('woff'),
-        url('../fonts/ClimateCrisis-Regular.ttf') format('truetype');
-    font-weight: normal;
+    src: url('../fonts/TikTokSans-Medium.eot');
+    src: url('../fonts/TikTokSans-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/TikTokSans-Medium.woff2') format('woff2'),
+        url('../fonts/TikTokSans-Medium.woff') format('woff'),
+        url('../fonts/TikTokSans-Medium.ttf') format('truetype');
+    font-weight: 500;
     font-style: normal;
     font-display: swap;
 }
